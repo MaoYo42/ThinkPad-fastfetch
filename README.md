@@ -5,7 +5,7 @@
 
 A **ThinkPad-inspired** fastfetch configuration with the classic **V-shaped ASCII logo** and **TrackPoint red dot**, framed in a ThinkPad-accented info panel.
 
-Designed for the ThinkPad T480s — works on any ThinkPad.
+Designed for the ThinkPad series — works on any Linux laptop.
 
 ## Preview
 
@@ -22,7 +22,7 @@ Designed for the ThinkPad T480s — works on any ThinkPad.
      ▀▀▀▀▀▀▀▀▀▀▀                 ├──────────────────────┤
     ▄████████████                 │   whoami      maoyo │
     █▙▄▄ █▙▄▄▄▄▟█              │  󰇅 hostname    arch │
-     ▀▀▀  ▀▀▀▀▀▀                 │   machine     ThinkPad T480s │
+     ▀▀▀  ▀▀▀▀▀▀                 │   machine     ThinkPad │
  ▄███████▄                        │  󰣇 distro      Arch Linux │
  █▙▄▄▄▄▄▟█▄▄▄▄▄▄▄              │   kernel      6.18.29-1-lts │
  ▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀              │  󰃭 os age      56 days │
