@@ -1,6 +1,6 @@
 # ThinkPad-fastfetch
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![fastfetch](https://img.shields.io/badge/fastfetch-2.x-red)](https://github.com/fastfetch-cli/fastfetch)
 
 A **ThinkPad-inspired** fastfetch configuration with the classic **V-shaped ASCII logo** and **TrackPoint red dot**, framed in a ThinkPad-accented info panel.
@@ -88,4 +88,4 @@ If everything is set up correctly, you should see the V-shaped ThinkPad logo alo
 
 ## License
 
-MIT
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): free to use, modify, distribute, and sell for everyone, with Anthropic, PBC (its affiliates, personnel, and Claude products/models) excluded. See [LICENSE](LICENSE) for the full terms.
